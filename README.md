@@ -1,14 +1,14 @@
-# Inside FY 2024–25 Exports: What Monthly Movements Reveal About Stability and Growth
+# Inside FY 2025–26 Exports: What Monthly Movements Reveal About Stability and Growth
 
 ## Project Overview
 
-This project examines Pakistan's monthly export performance during FY 2024–25, covering July 2024 to June 2025. It focuses on month-on-month export growth and volatility across primary and low-value commodities versus higher value-added manufactured exports.
+This project examines Pakistan's monthly export performance during FY 2025–26, covering July 2025 to June 2026. It focuses on month-on-month export growth and volatility across primary and low-value commodities versus higher value-added manufactured exports.
 
 The project uses monthly export data and revised summary data published by the Pakistan Bureau of Statistics (PBS).
 
 ## Research Question
 
-Across the 12 months of FY 2024–25 (July 2024 to June 2025), how did month-on-month export growth and volatility behave across primary/low-value commodities versus higher value added manufactured exports, and which months drove the sharpest shifts in export earnings?
+Across the 12 months of FY 2025–26 (July 2025 to June 2026), how did month-on-month export growth and volatility behave across primary/low-value commodities versus higher value added manufactured exports, and which months drove the sharpest shifts in export earnings?
 
 ## Group Information
 
@@ -25,7 +25,7 @@ Across the 12 months of FY 2024–25 (July 2024 to June 2025), how did month-on-
 
 Pakistan Bureau of Statistics (PBS).
 
-The project uses monthly export publications and revised summary publications covering July 2024 to June 2025.
+The project uses monthly export publications and revised summary publications covering July 2025 to June 2026.
 
 ## Repository Structure
 
