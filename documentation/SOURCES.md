@@ -6,7 +6,7 @@
 
 **Publication:** Monthly Foreign Trade Statistics and Revised Summary of Foreign Trade Statistics
 
-**Coverage Period:** July 2024 – June 2025
+**Coverage Period:** July 2025 – June 2026
 
 **Data Type:** Monthly export statistics
 
@@ -16,8 +16,8 @@
 
 | Dataset | Coverage | Format |
 |---|---|---|
-| Monthly Exports | July 2024 – June 2025 | XLSX |
-| Revised Summaries | July 2024 – June 2025 | XLSX |
+| Monthly Exports | July 2025 – June 2026 | XLSX |
+| Revised Summaries | July 2025 – June 2026 | XLSX |
 
 ## Source Links
 
