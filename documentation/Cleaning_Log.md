@@ -63,12 +63,12 @@ This log records what we did to the raw PBS export files, why we did it, and wha
 - **Classification is a draft.** It is set by three lists of item numbers in Cell 7. Debatable calls: cement, onyx, meat, petroleum products and "other food items". Changing a call means moving a number between lists and re-running the cell.
 - **Primary versus value-added is the main comparison.** The Intermediate tier is tracked separately, and a robustness check will move it to each side.
 - **"All other items" (about 6.8% of July exports) stays Unclassified.** It is kept in totals but out of the tier comparison.
+- **Each month is analysed from its own file only.** July uses the July file, August the August file, and so on. The previous-month (`prev`), same-month-last-year (`ly`) and published % change (`mom`, `yoy`) columns stay in the CSV files but are not used. The July file's own note says its June 2025 and July 2024 figures were revised by DRS (FBR) and received from PSW, so those columns come from a different data vintage than the current-month column. Month-on-month growth is therefore calculated by us from consecutive months' own current values (August against July, and so on up to June against May). That gives 12 monthly levels but 11 growth rates, because June 2025 is not one of our files. This must be stated on the poster.
 - **Values only.** Quantities are in different units (tonnes, dozens, pairs), so they are never added together.
 - **Currency:** US$ is the proposed main currency, with Rs as a cross-check (to be confirmed by the group).
 
 ## 7. Open items
 
-- Each file shows the previous month's figure as revised (marked F), and it can differ slightly from the figure in that month's own file (marked R). We must decide which one the month-on-month growth is computed from, and state it on the poster.
 - Confirm US$ as the main currency and the classification with the group.
 - Add the analysis log below once the analysis notebook is done.
 
